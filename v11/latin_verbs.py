@@ -40,7 +40,7 @@ VERB_GROUPS = {
         ('credo','credere','wierzyć','cred'), ('peto','petere','dążyć do','pet'),
         ('quaero','quaerere','szukać','quaer'), ('defendo','defendere','bronić','defend'),
         ('vendo','vendere','sprzedawać','vend'), ('ago','agere','działać','ag'),
-        ('gero','gerere','prowadzić; nosić','ger'), ('traho','trahere','ciągnąć','trah'),
+        ('gero','gerere','nosić;prowadzić','ger'), ('traho','trahere','ciągnąć','trah'),
     ],
     'III koniugacja (-io)': [
         ('capio','capere','brać','cap'), ('facio','facere','robić','fac'),
