@@ -644,7 +644,7 @@ class LatinTrainer(tk.Tk):
                 self._build_forms_fields()
             self.question_label.set("Podaj łacińskie formy rzeczownika")
             self.prompt.set(noun.polish.replace(";", " /"))
-            self.polish_sentence.set(f"{noun.group}   •   rodzaj: {noun.gender}")
+            self.polish_sentence.set(f"{noun.group}")
             self.forms_available = []
             for spec, entry in self.forms_entries.items():
                 try:
